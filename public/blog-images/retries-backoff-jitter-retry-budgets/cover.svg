@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="800" viewBox="0 0 1600 800" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9aa3b5"/></marker></defs>
+<rect width="1600" height="800" fill="#0b0d12"/>
+<defs><radialGradient id="g" cx="50%" cy="50%" r="45%"><stop offset="0" stop-color="#60a5fa" stop-opacity="0.18"/><stop offset="1" stop-color="#60a5fa" stop-opacity="0"/></radialGradient></defs><rect width="1600" height="800" fill="url(#g)"/>
+<text x="72" y="300" fill="#60a5fa" font-size="24" font-weight="700" letter-spacing="5">BACKEND</text>
+<text x="72" y="372" fill="#f4f5f8" font-size="56" font-weight="800">Retries</text>
+<text x="72" y="436" fill="#f4f5f8" font-size="56" font-weight="800">without</text>
+<text x="72" y="500" fill="#f4f5f8" font-size="56" font-weight="800">a storm</text>
+<rect x="440" y="230" width="720" height="150" rx="16" fill="#171a23"/>
+<rect x="440" y="420" width="720" height="150" rx="16" fill="#171a23"/>
+<line x1="480" y1="340" x2="1120" y2="340" stroke="#3a4152" stroke-width="3"/>
+<line x1="480" y1="530" x2="1120" y2="530" stroke="#3a4152" stroke-width="3"/>
+<circle cx="540" cy="320" r="6" fill="#f87171"/>
+<circle cx="540" cy="306" r="6" fill="#f87171"/>
+<circle cx="540" cy="292" r="6" fill="#f87171"/>
+<circle cx="540" cy="278" r="6" fill="#f87171"/>
+<circle cx="540" cy="264" r="6" fill="#f87171"/>
+<circle cx="540" cy="250" r="6" fill="#f87171"/>
+<circle cx="680" cy="320" r="6" fill="#f87171"/>
+<circle cx="680" cy="306" r="6" fill="#f87171"/>
+<circle cx="680" cy="292" r="6" fill="#f87171"/>
+<circle cx="680" cy="278" r="6" fill="#f87171"/>
+<circle cx="680" cy="264" r="6" fill="#f87171"/>
+<circle cx="680" cy="250" r="6" fill="#f87171"/>
+<circle cx="860" cy="320" r="6" fill="#f87171"/>
+<circle cx="860" cy="306" r="6" fill="#f87171"/>
+<circle cx="860" cy="292" r="6" fill="#f87171"/>
+<circle cx="860" cy="278" r="6" fill="#f87171"/>
+<circle cx="860" cy="264" r="6" fill="#f87171"/>
+<circle cx="860" cy="250" r="6" fill="#f87171"/>
+<circle cx="497" cy="487" r="6" fill="#34d399"/>
+<circle cx="536" cy="515" r="6" fill="#34d399"/>
+<circle cx="567" cy="487" r="6" fill="#34d399"/>
+<circle cx="603" cy="487" r="6" fill="#34d399"/>
+<circle cx="639" cy="515" r="6" fill="#34d399"/>
+<circle cx="673" cy="515" r="6" fill="#34d399"/>
+<circle cx="705" cy="501" r="6" fill="#34d399"/>
+<circle cx="740" cy="515" r="6" fill="#34d399"/>
+<circle cx="769" cy="487" r="6" fill="#34d399"/>
+<circle cx="807" cy="487" r="6" fill="#34d399"/>
+<circle cx="842" cy="501" r="6" fill="#34d399"/>
+<circle cx="874" cy="487" r="6" fill="#34d399"/>
+<circle cx="904" cy="515" r="6" fill="#34d399"/>
+<circle cx="946" cy="515" r="6" fill="#34d399"/>
+<circle cx="978" cy="501" r="6" fill="#34d399"/>
+<circle cx="1015" cy="515" r="6" fill="#34d399"/>
+<circle cx="1048" cy="515" r="6" fill="#34d399"/>
+<circle cx="1074" cy="487" r="6" fill="#34d399"/>
+<text x="1130" y="262" text-anchor="end" fill="#f87171" font-size="20" font-weight="700" font-family="ui-monospace, Menlo, Consolas, monospace">no jitter</text>
+<text x="1130" y="452" text-anchor="end" fill="#34d399" font-size="20" font-weight="700" font-family="ui-monospace, Menlo, Consolas, monospace">full jitter</text>
+<g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="22">
+<rect x="1250" y="230" width="280" height="56" rx="28" fill="#171a23" stroke="#60a5fa" stroke-width="2"/><text x="1390" y="266" fill="#e8eaf0" text-anchor="middle">backoff</text>
+<rect x="1250" y="326" width="280" height="56" rx="28" fill="#171a23" stroke="#34d399" stroke-width="2"/><text x="1390" y="362" fill="#e8eaf0" text-anchor="middle">jitter</text>
+<rect x="1250" y="422" width="280" height="56" rx="28" fill="#171a23" stroke="#facc15" stroke-width="2"/><text x="1390" y="458" fill="#e8eaf0" text-anchor="middle">budget</text>
+<rect x="1250" y="518" width="280" height="56" rx="28" fill="#171a23" stroke="#a78bfa" stroke-width="2"/><text x="1390" y="554" fill="#e8eaf0" text-anchor="middle">Retry-After</text>
+</g>
+</svg>

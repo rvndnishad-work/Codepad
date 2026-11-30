@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9aa3b5"/></marker></defs>
+<rect width="960" height="560" fill="#0f1117"/>
+<text x="240" y="44" fill="#f87171" font-size="21" font-weight="700" text-anchor="middle">Every layer retries 3 times</text>
+<text x="720" y="44" fill="#34d399" font-size="21" font-weight="700" text-anchor="middle">Only the layer above the database retries</text>
+<rect x="50" y="75" width="380" height="50" rx="10" fill="#171a23" stroke="#3a4152" stroke-width="2"/>
+<text x="70" y="107" fill="#e8eaf0" font-size="19">API gateway</text>
+<text x="410" y="107" fill="#f87171" font-size="19" font-weight="700" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace">1 call</text>
+<line x1="240" y1="127" x2="240" y2="153" stroke="#9aa3b5" stroke-width="2" marker-end="url(#a)"/>
+<rect x="50" y="155" width="380" height="50" rx="10" fill="#171a23" stroke="#3a4152" stroke-width="2"/>
+<text x="70" y="187" fill="#e8eaf0" font-size="19">Order service</text>
+<text x="410" y="187" fill="#f87171" font-size="19" font-weight="700" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace">3 calls</text>
+<line x1="240" y1="207" x2="240" y2="233" stroke="#9aa3b5" stroke-width="2" marker-end="url(#a)"/>
+<rect x="50" y="235" width="380" height="50" rx="10" fill="#171a23" stroke="#3a4152" stroke-width="2"/>
+<text x="70" y="267" fill="#e8eaf0" font-size="19">Inventory service</text>
+<text x="410" y="267" fill="#f87171" font-size="19" font-weight="700" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace">9 calls</text>
+<line x1="240" y1="287" x2="240" y2="313" stroke="#9aa3b5" stroke-width="2" marker-end="url(#a)"/>
+<rect x="50" y="315" width="380" height="50" rx="10" fill="#171a23" stroke="#3a4152" stroke-width="2"/>
+<text x="70" y="347" fill="#e8eaf0" font-size="19">Stock library</text>
+<text x="410" y="347" fill="#f87171" font-size="19" font-weight="700" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace">27 calls</text>
+<line x1="240" y1="367" x2="240" y2="393" stroke="#9aa3b5" stroke-width="2" marker-end="url(#a)"/>
+<rect x="50" y="395" width="380" height="50" rx="10" fill="#171a23" stroke="#3a4152" stroke-width="2"/>
+<text x="70" y="427" fill="#e8eaf0" font-size="19">DB proxy</text>
+<text x="410" y="427" fill="#f87171" font-size="19" font-weight="700" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace">81 calls</text>
+<line x1="240" y1="447" x2="240" y2="473" stroke="#9aa3b5" stroke-width="2" marker-end="url(#a)"/>
+<rect x="50" y="475" width="380" height="50" rx="10" fill="#171a23" stroke="#f87171" stroke-width="2"/>
+<text x="70" y="507" fill="#e8eaf0" font-size="19">Database</text>
+<text x="410" y="507" fill="#f87171" font-size="19" font-weight="700" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace">243 calls</text>
+<rect x="530" y="75" width="380" height="50" rx="10" fill="#171a23" stroke="#3a4152" stroke-width="2"/>
+<text x="550" y="107" fill="#e8eaf0" font-size="19">API gateway</text>
+<text x="890" y="107" fill="#34d399" font-size="19" font-weight="700" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace">1 call</text>
+<line x1="720" y1="127" x2="720" y2="153" stroke="#9aa3b5" stroke-width="2" marker-end="url(#a)"/>
+<rect x="530" y="155" width="380" height="50" rx="10" fill="#171a23" stroke="#3a4152" stroke-width="2"/>
+<text x="550" y="187" fill="#e8eaf0" font-size="19">Order service</text>
+<text x="890" y="187" fill="#34d399" font-size="19" font-weight="700" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace">1 call</text>
+<line x1="720" y1="207" x2="720" y2="233" stroke="#9aa3b5" stroke-width="2" marker-end="url(#a)"/>
+<rect x="530" y="235" width="380" height="50" rx="10" fill="#171a23" stroke="#3a4152" stroke-width="2"/>
+<text x="550" y="267" fill="#e8eaf0" font-size="19">Inventory service</text>
+<text x="890" y="267" fill="#34d399" font-size="19" font-weight="700" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace">1 call</text>
+<line x1="720" y1="287" x2="720" y2="313" stroke="#9aa3b5" stroke-width="2" marker-end="url(#a)"/>
+<rect x="530" y="315" width="380" height="50" rx="10" fill="#171a23" stroke="#3a4152" stroke-width="2"/>
+<text x="550" y="347" fill="#e8eaf0" font-size="19">Stock library</text>
+<text x="890" y="347" fill="#34d399" font-size="19" font-weight="700" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace">1 call</text>
+<line x1="720" y1="367" x2="720" y2="393" stroke="#9aa3b5" stroke-width="2" marker-end="url(#a)"/>
+<rect x="530" y="395" width="380" height="50" rx="10" fill="#171a23" stroke="#3a4152" stroke-width="2"/>
+<text x="550" y="427" fill="#e8eaf0" font-size="19">DB proxy</text>
+<text x="890" y="427" fill="#34d399" font-size="19" font-weight="700" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace">1 call</text>
+<line x1="720" y1="447" x2="720" y2="473" stroke="#9aa3b5" stroke-width="2" marker-end="url(#a)"/>
+<rect x="530" y="475" width="380" height="50" rx="10" fill="#171a23" stroke="#34d399" stroke-width="2"/>
+<text x="550" y="507" fill="#e8eaf0" font-size="19">Database</text>
+<text x="890" y="507" fill="#34d399" font-size="19" font-weight="700" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace">3 calls</text>
+</svg>

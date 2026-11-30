@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9aa3b5"/></marker></defs>
+<rect width="960" height="500" fill="#0f1117"/>
+<rect x="400" y="70" width="160" height="370" rx="12" fill="#171a23" stroke="#3a4152" stroke-width="2"/>
+<rect x="414" y="403" width="132" height="28" rx="6" fill="#facc15" fill-opacity="0.9"/>
+<rect x="414" y="367" width="132" height="28" rx="6" fill="#facc15" fill-opacity="0.9"/>
+<rect x="414" y="331" width="132" height="28" rx="6" fill="#facc15" fill-opacity="0.9"/>
+<rect x="414" y="295" width="132" height="28" rx="6" fill="#facc15" fill-opacity="0.9"/>
+<rect x="414" y="259" width="132" height="28" rx="6" fill="#facc15" fill-opacity="0.9"/>
+<rect x="414" y="223" width="132" height="28" rx="6" fill="#facc15" fill-opacity="0.9"/>
+<rect x="414" y="187" width="132" height="28" rx="6" fill="#facc15" fill-opacity="0.9"/>
+<rect x="414" y="151" width="132" height="28" rx="6" fill="#2a2f3d" fill-opacity="1"/>
+<rect x="414" y="115" width="132" height="28" rx="6" fill="#2a2f3d" fill-opacity="1"/>
+<rect x="414" y="79" width="132" height="28" rx="6" fill="#2a2f3d" fill-opacity="1"/>
+<line x1="380" y1="255" x2="580" y2="255" stroke="#a78bfa" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="480" y="480" fill="#9aa3b5" font-size="18" text-anchor="middle">10 token bucket</text>
+<rect x="40" y="110" width="250" height="90" rx="12" fill="#171a23" stroke="#f87171" stroke-width="2"/>
+<text x="165" y="148" fill="#f87171" font-size="21" font-weight="700" text-anchor="middle">Failure</text>
+<text x="165" y="178" fill="#e8eaf0" font-size="18" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">minus 1 token</text>
+<line x1="292" y1="155" x2="372" y2="155" stroke="#9aa3b5" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="280" width="250" height="90" rx="12" fill="#171a23" stroke="#34d399" stroke-width="2"/>
+<text x="165" y="318" fill="#34d399" font-size="21" font-weight="700" text-anchor="middle">Success</text>
+<text x="165" y="348" fill="#e8eaf0" font-size="18" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">plus 0.1 token</text>
+<line x1="292" y1="325" x2="372" y2="325" stroke="#9aa3b5" stroke-width="2" marker-end="url(#a)"/>
+<rect x="640" y="110" width="280" height="90" rx="12" fill="#171a23" stroke="#34d399" stroke-width="2"/>
+<text x="780" y="148" fill="#34d399" font-size="20" font-weight="700" text-anchor="middle">Above the line</text>
+<text x="780" y="178" fill="#e8eaf0" font-size="18" text-anchor="middle">retries allowed</text>
+<rect x="640" y="280" width="280" height="90" rx="12" fill="#171a23" stroke="#f87171" stroke-width="2"/>
+<text x="780" y="318" fill="#f87171" font-size="20" font-weight="700" text-anchor="middle">At or below the line</text>
+<text x="780" y="348" fill="#e8eaf0" font-size="18" text-anchor="middle">first attempts only</text>
+<text x="590" y="245" fill="#a78bfa" font-size="16" font-weight="700">half</text>
+</svg>

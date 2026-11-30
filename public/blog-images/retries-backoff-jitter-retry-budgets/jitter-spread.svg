@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9aa3b5"/></marker></defs>
+<rect width="960" height="440" fill="#0f1117"/>
+<text x="40" y="52" fill="#e8eaf0" font-size="22" font-weight="700">When 1,000 clients send their 4th attempt</text>
+<text x="340" y="112" fill="#9aa3b5" font-size="17" text-anchor="middle">0 to 200 ms</text>
+<text x="512" y="112" fill="#9aa3b5" font-size="17" text-anchor="middle">200 to 400 ms</text>
+<text x="684" y="112" fill="#9aa3b5" font-size="17" text-anchor="middle">400 to 600 ms</text>
+<text x="856" y="112" fill="#9aa3b5" font-size="17" text-anchor="middle">600 to 800 ms</text>
+<text x="40" y="184" fill="#e8eaf0" font-size="20">No jitter</text>
+<rect x="260" y="136" width="160" height="80" rx="8" fill="#f87171" fill-opacity="0.08" stroke="#2a2f3d"/>
+<text x="340" y="186" fill="#e8eaf0" font-size="22" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">0</text>
+<rect x="432" y="136" width="160" height="80" rx="8" fill="#f87171" fill-opacity="0.08" stroke="#2a2f3d"/>
+<text x="512" y="186" fill="#e8eaf0" font-size="22" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">0</text>
+<rect x="604" y="136" width="160" height="80" rx="8" fill="#f87171" fill-opacity="0.08" stroke="#2a2f3d"/>
+<text x="684" y="186" fill="#e8eaf0" font-size="22" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">0</text>
+<rect x="776" y="136" width="160" height="80" rx="8" fill="#f87171" fill-opacity="1.00" stroke="#2a2f3d"/>
+<text x="856" y="186" fill="#0b0d12" font-size="22" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">1000</text>
+<text x="40" y="280" fill="#e8eaf0" font-size="20">Full jitter</text>
+<rect x="260" y="232" width="160" height="80" rx="8" fill="#34d399" fill-opacity="0.22" stroke="#2a2f3d"/>
+<text x="340" y="282" fill="#e8eaf0" font-size="22" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">148</text>
+<rect x="432" y="232" width="160" height="80" rx="8" fill="#34d399" fill-opacity="0.54" stroke="#2a2f3d"/>
+<text x="512" y="282" fill="#e8eaf0" font-size="22" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">498</text>
+<rect x="604" y="232" width="160" height="80" rx="8" fill="#34d399" fill-opacity="0.39" stroke="#2a2f3d"/>
+<text x="684" y="282" fill="#e8eaf0" font-size="22" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">336</text>
+<rect x="776" y="232" width="160" height="80" rx="8" fill="#34d399" fill-opacity="0.10" stroke="#2a2f3d"/>
+<text x="856" y="282" fill="#e8eaf0" font-size="22" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">18</text>
+<text x="40" y="376" fill="#e8eaf0" font-size="20">Equal jitter</text>
+<rect x="260" y="328" width="160" height="80" rx="8" fill="#34d399" fill-opacity="0.08" stroke="#2a2f3d"/>
+<text x="340" y="378" fill="#e8eaf0" font-size="22" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">0</text>
+<rect x="432" y="328" width="160" height="80" rx="8" fill="#34d399" fill-opacity="0.09" stroke="#2a2f3d"/>
+<text x="512" y="378" fill="#e8eaf0" font-size="22" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">9</text>
+<rect x="604" y="328" width="160" height="80" rx="8" fill="#34d399" fill-opacity="0.85" stroke="#2a2f3d"/>
+<text x="684" y="378" fill="#0b0d12" font-size="22" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">840</text>
+<rect x="776" y="328" width="160" height="80" rx="8" fill="#34d399" fill-opacity="0.22" stroke="#2a2f3d"/>
+<text x="856" y="378" fill="#e8eaf0" font-size="22" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">151</text>
+</svg>

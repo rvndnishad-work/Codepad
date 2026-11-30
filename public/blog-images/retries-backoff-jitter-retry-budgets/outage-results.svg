@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9aa3b5"/></marker></defs>
+<rect width="960" height="500" fill="#0f1117"/>
+<text x="40" y="52" fill="#e8eaf0" font-size="22" font-weight="700">Clients served out of 500 after a 1 second outage</text>
+<text x="40" y="127" fill="#e8eaf0" font-size="19">No backoff</text>
+<rect x="300" y="100" width="520" height="38" rx="6" fill="#171a23"/>
+<text x="844" y="127" fill="#f87171" font-size="20" font-weight="700" font-family="ui-monospace, Menlo, Consolas, monospace">0</text>
+<text x="40" y="189" fill="#e8eaf0" font-size="19">Fixed 100 ms</text>
+<rect x="300" y="162" width="520" height="38" rx="6" fill="#171a23"/>
+<text x="844" y="189" fill="#f87171" font-size="20" font-weight="700" font-family="ui-monospace, Menlo, Consolas, monospace">0</text>
+<text x="40" y="251" fill="#e8eaf0" font-size="19">Exponential, no jitter</text>
+<rect x="300" y="224" width="520" height="38" rx="6" fill="#171a23"/>
+<rect x="300" y="224" width="104" height="38" rx="6" fill="#facc15"/>
+<text x="844" y="251" fill="#facc15" font-size="20" font-weight="700" font-family="ui-monospace, Menlo, Consolas, monospace">100</text>
+<text x="40" y="313" fill="#e8eaf0" font-size="19">Full jitter</text>
+<rect x="300" y="286" width="520" height="38" rx="6" fill="#171a23"/>
+<rect x="300" y="286" width="520" height="38" rx="6" fill="#34d399"/>
+<text x="844" y="313" fill="#34d399" font-size="20" font-weight="700" font-family="ui-monospace, Menlo, Consolas, monospace">500</text>
+<text x="40" y="375" fill="#e8eaf0" font-size="19">Equal jitter</text>
+<rect x="300" y="348" width="520" height="38" rx="6" fill="#171a23"/>
+<rect x="300" y="348" width="520" height="38" rx="6" fill="#34d399"/>
+<text x="844" y="375" fill="#34d399" font-size="20" font-weight="700" font-family="ui-monospace, Menlo, Consolas, monospace">500</text>
+<text x="40" y="437" fill="#e8eaf0" font-size="19">Decorrelated jitter</text>
+<rect x="300" y="410" width="520" height="38" rx="6" fill="#171a23"/>
+<rect x="300" y="410" width="499" height="38" rx="6" fill="#34d399"/>
+<text x="844" y="437" fill="#34d399" font-size="20" font-weight="700" font-family="ui-monospace, Menlo, Consolas, monospace">480</text>
+<text x="300" y="492" fill="#9aa3b5" font-size="16">0</text><text x="820" y="492" fill="#9aa3b5" font-size="16" text-anchor="end">500</text>
+</svg>

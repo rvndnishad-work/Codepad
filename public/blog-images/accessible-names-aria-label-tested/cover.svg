@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="800" viewBox="0 0 1600 800" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9aa3b5"/></marker></defs>
+<rect width="1600" height="800" fill="#0b0d12"/>
+<defs><radialGradient id="g" cx="50%" cy="50%" r="45%"><stop offset="0" stop-color="#34d399" stop-opacity="0.16"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient></defs><rect width="1600" height="800" fill="url(#g)"/>
+<text x="72" y="300" fill="#34d399" font-size="24" font-weight="700" letter-spacing="5">FRONTEND</text>
+<text x="72" y="372" fill="#f4f5f8" font-size="56" font-weight="800">What is</text>
+<text x="72" y="436" fill="#f4f5f8" font-size="56" font-weight="800">this button</text>
+<text x="72" y="500" fill="#f4f5f8" font-size="56" font-weight="800">called?</text>
+<rect x="520" y="300" width="200" height="200" rx="28" fill="#171a23" stroke="#3a4152" stroke-width="4"/>
+<path d="M580 360 L660 440 M660 360 L580 440" stroke="#e8eaf0" stroke-width="14" stroke-linecap="round"/>
+<line x1="740" y1="400" x2="830" y2="400" stroke="#9aa3b5" stroke-width="3" marker-end="url(#a)"/>
+<rect x="850" y="250" width="300" height="100" rx="20" fill="#171a23" stroke="#f87171" stroke-width="3"/>
+<text x="1000" y="312" fill="#f87171" font-size="30" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">button</text>
+<rect x="850" y="450" width="300" height="100" rx="20" fill="#171a23" stroke="#34d399" stroke-width="3"/>
+<text x="1000" y="512" fill="#34d399" font-size="30" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">Close, button</text>
+<g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="22">
+<rect x="1250" y="230" width="280" height="56" rx="28" fill="#171a23" stroke="#facc15" stroke-width="2"/><text x="1390" y="266" fill="#e8eaf0" text-anchor="middle">aria-label</text>
+<rect x="1250" y="326" width="280" height="56" rx="28" fill="#171a23" stroke="#60a5fa" stroke-width="2"/><text x="1390" y="362" fill="#e8eaf0" text-anchor="middle">label</text>
+<rect x="1250" y="422" width="280" height="56" rx="28" fill="#171a23" stroke="#a78bfa" stroke-width="2"/><text x="1390" y="458" fill="#e8eaf0" text-anchor="middle">alt</text>
+<rect x="1250" y="518" width="280" height="56" rx="28" fill="#171a23" stroke="#34d399" stroke-width="2"/><text x="1390" y="554" fill="#e8eaf0" text-anchor="middle">getByRole</text>
+</g>
+</svg>

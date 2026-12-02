@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9aa3b5"/></marker></defs>
+<rect width="960" height="560" fill="#0f1117"/>
+<rect x="120" y="30" width="720" height="60" rx="12" fill="#171a23" stroke="#facc15" stroke-width="2"/>
+<circle cx="164" cy="60" r="18" fill="#facc15"/><text x="164" y="67" fill="#0b0d12" font-size="18" font-weight="800" text-anchor="middle">1</text>
+<text x="206" y="68" fill="#e8eaf0" font-size="21" font-weight="700" font-family="ui-monospace, Menlo, Consolas, monospace">aria-labelledby</text>
+<text x="816" y="68" fill="#9aa3b5" font-size="18" text-anchor="end">text of the referenced elements</text>
+<line x1="480" y1="92" x2="480" y2="114" stroke="#9aa3b5" stroke-width="2" marker-end="url(#a)"/>
+<rect x="120" y="116" width="720" height="60" rx="12" fill="#171a23" stroke="#facc15" stroke-width="2"/>
+<circle cx="164" cy="146" r="18" fill="#facc15"/><text x="164" y="153" fill="#0b0d12" font-size="18" font-weight="800" text-anchor="middle">2</text>
+<text x="206" y="154" fill="#e8eaf0" font-size="21" font-weight="700" font-family="ui-monospace, Menlo, Consolas, monospace">aria-label</text>
+<text x="816" y="154" fill="#9aa3b5" font-size="18" text-anchor="end">the attribute value, if not empty</text>
+<line x1="480" y1="178" x2="480" y2="200" stroke="#9aa3b5" stroke-width="2" marker-end="url(#a)"/>
+<rect x="120" y="202" width="720" height="60" rx="12" fill="#171a23" stroke="#60a5fa" stroke-width="2"/>
+<circle cx="164" cy="232" r="18" fill="#60a5fa"/><text x="164" y="239" fill="#0b0d12" font-size="18" font-weight="800" text-anchor="middle">3</text>
+<text x="206" y="240" fill="#e8eaf0" font-size="21" font-weight="700" font-family="ui-monospace, Menlo, Consolas, monospace">Native label</text>
+<text x="816" y="240" fill="#9aa3b5" font-size="18" text-anchor="end">label, alt, legend, caption</text>
+<line x1="480" y1="264" x2="480" y2="286" stroke="#9aa3b5" stroke-width="2" marker-end="url(#a)"/>
+<rect x="120" y="288" width="720" height="60" rx="12" fill="#171a23" stroke="#34d399" stroke-width="2"/>
+<circle cx="164" cy="318" r="18" fill="#34d399"/><text x="164" y="325" fill="#0b0d12" font-size="18" font-weight="800" text-anchor="middle">4</text>
+<text x="206" y="326" fill="#e8eaf0" font-size="21" font-weight="700" font-family="ui-monospace, Menlo, Consolas, monospace">Content</text>
+<text x="816" y="326" fill="#9aa3b5" font-size="18" text-anchor="end">text inside buttons, links, headings</text>
+<line x1="480" y1="350" x2="480" y2="372" stroke="#9aa3b5" stroke-width="2" marker-end="url(#a)"/>
+<rect x="120" y="374" width="720" height="60" rx="12" fill="#171a23" stroke="#9aa3b5" stroke-width="2"/>
+<circle cx="164" cy="404" r="18" fill="#9aa3b5"/><text x="164" y="411" fill="#0b0d12" font-size="18" font-weight="800" text-anchor="middle">5</text>
+<text x="206" y="412" fill="#e8eaf0" font-size="21" font-weight="700" font-family="ui-monospace, Menlo, Consolas, monospace">title</text>
+<text x="816" y="412" fill="#9aa3b5" font-size="18" text-anchor="end">tooltip text, last resort</text>
+<line x1="480" y1="436" x2="480" y2="458" stroke="#9aa3b5" stroke-width="2" marker-end="url(#a)"/>
+<rect x="120" y="460" width="720" height="60" rx="12" fill="#171a23" stroke="#9aa3b5" stroke-width="2"/>
+<circle cx="164" cy="490" r="18" fill="#9aa3b5"/><text x="164" y="497" fill="#0b0d12" font-size="18" font-weight="800" text-anchor="middle">6</text>
+<text x="206" y="498" fill="#e8eaf0" font-size="21" font-weight="700" font-family="ui-monospace, Menlo, Consolas, monospace">placeholder</text>
+<text x="816" y="498" fill="#9aa3b5" font-size="18" text-anchor="end">inputs only, after title</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9aa3b5"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#f87171"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#34d399"/></marker></defs>
+<rect width="960" height="440" fill="#0f1117"/>
+<text x="430" y="60" fill="#e8eaf0" font-size="20" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">implicit</text>
+<text x="610" y="60" fill="#e8eaf0" font-size="20" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">Lax</text>
+<text x="790" y="60" fill="#e8eaf0" font-size="20" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">Strict</text>
+<text x="40" y="140" fill="#e8eaf0" font-size="19">fetch with credentials</text>
+<rect x="355" y="90" width="150" height="76" rx="12" fill="#f87171" fill-opacity="0.15" stroke="#f87171" stroke-width="2"/><text x="430" y="135" fill="#f87171" font-size="18" font-weight="700" text-anchor="middle">no</text>
+<rect x="535" y="90" width="150" height="76" rx="12" fill="#f87171" fill-opacity="0.15" stroke="#f87171" stroke-width="2"/><text x="610" y="135" fill="#f87171" font-size="18" font-weight="700" text-anchor="middle">no</text>
+<rect x="715" y="90" width="150" height="76" rx="12" fill="#f87171" fill-opacity="0.15" stroke="#f87171" stroke-width="2"/><text x="790" y="135" fill="#f87171" font-size="18" font-weight="700" text-anchor="middle">no</text>
+<text x="40" y="250" fill="#e8eaf0" font-size="19">Link click (GET)</text>
+<rect x="355" y="200" width="150" height="76" rx="12" fill="#34d399" fill-opacity="0.15" stroke="#34d399" stroke-width="2"/><text x="430" y="245" fill="#34d399" font-size="18" font-weight="700" text-anchor="middle">sent</text>
+<rect x="535" y="200" width="150" height="76" rx="12" fill="#34d399" fill-opacity="0.15" stroke="#34d399" stroke-width="2"/><text x="610" y="245" fill="#34d399" font-size="18" font-weight="700" text-anchor="middle">sent</text>
+<rect x="715" y="200" width="150" height="76" rx="12" fill="#f87171" fill-opacity="0.15" stroke="#f87171" stroke-width="2"/><text x="790" y="245" fill="#f87171" font-size="18" font-weight="700" text-anchor="middle">no</text>
+<text x="40" y="360" fill="#e8eaf0" font-size="19">Form POST</text>
+<rect x="355" y="310" width="150" height="76" rx="12" fill="#facc15" fill-opacity="0.15" stroke="#facc15" stroke-width="2"/><text x="430" y="355" fill="#facc15" font-size="18" font-weight="700" text-anchor="middle">under 2 min</text>
+<rect x="535" y="310" width="150" height="76" rx="12" fill="#f87171" fill-opacity="0.15" stroke="#f87171" stroke-width="2"/><text x="610" y="355" fill="#f87171" font-size="18" font-weight="700" text-anchor="middle">no</text>
+<rect x="715" y="310" width="150" height="76" rx="12" fill="#f87171" fill-opacity="0.15" stroke="#f87171" stroke-width="2"/><text x="790" y="355" fill="#f87171" font-size="18" font-weight="700" text-anchor="middle">no</text>
+</svg>

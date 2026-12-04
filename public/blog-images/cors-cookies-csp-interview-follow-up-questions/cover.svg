@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="800" viewBox="0 0 1600 800" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9aa3b5"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#f87171"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#34d399"/></marker></defs>
+<rect width="1600" height="800" fill="#0b0d12"/>
+<defs><radialGradient id="gg" cx="50%" cy="50%" r="45%"><stop offset="0" stop-color="#facc15" stop-opacity="0.14"/><stop offset="1" stop-color="#facc15" stop-opacity="0"/></radialGradient></defs><rect width="1600" height="800" fill="url(#gg)"/>
+<text x="72" y="300" fill="#facc15" font-size="24" font-weight="700" letter-spacing="5">INTERVIEW</text>
+<text x="72" y="372" fill="#f4f5f8" font-size="56" font-weight="800">Browser</text>
+<text x="72" y="436" fill="#f4f5f8" font-size="56" font-weight="800">security,</text>
+<text x="72" y="500" fill="#f4f5f8" font-size="56" font-weight="800">tested</text>
+<rect x="470" y="290" width="260" height="220" rx="16" fill="#171a23" stroke="#60a5fa" stroke-width="3"/>
+<rect x="470" y="290" width="260" height="44" rx="16" fill="#60a5fa" fill-opacity="0.25"/>
+<text x="600" y="320" fill="#e8eaf0" font-size="20" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">localhost:8080</text>
+<rect x="870" y="290" width="260" height="220" rx="16" fill="#171a23" stroke="#a78bfa" stroke-width="3"/>
+<rect x="870" y="290" width="260" height="44" rx="16" fill="#a78bfa" fill-opacity="0.25"/>
+<text x="1000" y="320" fill="#e8eaf0" font-size="20" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">127.0.0.1:8081</text>
+<line x1="736" y1="380" x2="862" y2="380" stroke="#34d399" stroke-width="4" marker-end="url(#g)"/>
+<line x1="862" y1="450" x2="742" y2="450" stroke="#f87171" stroke-width="4" stroke-dasharray="10 8" marker-end="url(#r)"/>
+<text x="600" y="420" fill="#9aa3b5" font-size="22" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">fetch()</text>
+<text x="1000" y="420" fill="#9aa3b5" font-size="22" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">POST /api</text>
+<g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="22">
+<rect x="1250" y="230" width="280" height="56" rx="28" fill="#171a23" stroke="#60a5fa" stroke-width="2"/><text x="1390" y="266" fill="#e8eaf0" text-anchor="middle">CORS</text>
+<rect x="1250" y="326" width="280" height="56" rx="28" fill="#171a23" stroke="#34d399" stroke-width="2"/><text x="1390" y="362" fill="#e8eaf0" text-anchor="middle">SameSite</text>
+<rect x="1250" y="422" width="280" height="56" rx="28" fill="#171a23" stroke="#f87171" stroke-width="2"/><text x="1390" y="458" fill="#e8eaf0" text-anchor="middle">CSP</text>
+<rect x="1250" y="518" width="280" height="56" rx="28" fill="#171a23" stroke="#a78bfa" stroke-width="2"/><text x="1390" y="554" fill="#e8eaf0" text-anchor="middle">no-cache</text>
+</g>
+</svg>

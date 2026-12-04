@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9aa3b5"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#f87171"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#34d399"/></marker></defs>
+<rect width="960" height="640" fill="#0f1117"/>
+<rect x="40" y="30" width="220" height="54" rx="12" fill="#171a23" stroke="#60a5fa" stroke-width="2"/><text x="150" y="64" fill="#e8eaf0" font-size="20" font-weight="700" text-anchor="middle">Page</text>
+<line x1="150" y1="90" x2="150" y2="610" stroke="#2a2f3d" stroke-width="2" stroke-dasharray="6 6"/>
+<rect x="370" y="30" width="220" height="54" rx="12" fill="#171a23" stroke="#facc15" stroke-width="2"/><text x="480" y="64" fill="#e8eaf0" font-size="20" font-weight="700" text-anchor="middle">Browser</text>
+<line x1="480" y1="90" x2="480" y2="610" stroke="#2a2f3d" stroke-width="2" stroke-dasharray="6 6"/>
+<rect x="700" y="30" width="220" height="54" rx="12" fill="#171a23" stroke="#a78bfa" stroke-width="2"/><text x="810" y="64" fill="#e8eaf0" font-size="20" font-weight="700" text-anchor="middle">API server</text>
+<line x1="810" y1="90" x2="810" y2="610" stroke="#2a2f3d" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="158" y1="140" x2="470" y2="140" stroke="#9aa3b5" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="315" y="126" fill="#e8eaf0" font-size="17" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">fetch POST, JSON body</text>
+<line x1="488" y1="220" x2="800" y2="220" stroke="#9aa3b5" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="645" y="206" fill="#e8eaf0" font-size="17" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">OPTIONS /data</text>
+<line x1="802" y1="300" x2="490" y2="300" stroke="#34d399" stroke-width="2.5" marker-end="url(#g)"/>
+<text x="645" y="286" fill="#34d399" font-size="17" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">204, Allow-Origin, Max-Age</text>
+<line x1="488" y1="380" x2="800" y2="380" stroke="#9aa3b5" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="645" y="366" fill="#e8eaf0" font-size="17" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">POST /data</text>
+<line x1="802" y1="460" x2="490" y2="460" stroke="#34d399" stroke-width="2.5" marker-end="url(#g)"/>
+<text x="645" y="446" fill="#34d399" font-size="17" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">200 OK</text>
+<line x1="472" y1="540" x2="160" y2="540" stroke="#34d399" stroke-width="2.5" marker-end="url(#g)"/>
+<text x="315" y="526" fill="#34d399" font-size="17" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">response</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="800" viewBox="0 0 1600 800" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9aa3b5"/></marker></defs>
+<rect width="1600" height="800" fill="#0b0d12"/>
+<defs><radialGradient id="g" cx="50%" cy="50%" r="45%"><stop offset="0" stop-color="#60a5fa" stop-opacity="0.18"/><stop offset="1" stop-color="#60a5fa" stop-opacity="0"/></radialGradient></defs><rect width="1600" height="800" fill="url(#g)"/>
+<text x="72" y="300" fill="#60a5fa" font-size="24" font-weight="700" letter-spacing="5">BACKEND</text>
+<text x="72" y="372" fill="#f4f5f8" font-size="56" font-weight="800">N+1</text>
+<text x="72" y="436" fill="#f4f5f8" font-size="56" font-weight="800">queries,</text>
+<text x="72" y="500" fill="#f4f5f8" font-size="56" font-weight="800">measured</text>
+<rect x="460" y="300" width="160" height="200" rx="16" fill="#171a23" stroke="#60a5fa" stroke-width="3"/><text x="540" y="410" fill="#e8eaf0" font-size="28" text-anchor="middle" font-weight="700">App</text>
+<rect x="980" y="300" width="160" height="200" rx="16" fill="#171a23" stroke="#a78bfa" stroke-width="3"/><text x="1060" y="410" fill="#e8eaf0" font-size="28" text-anchor="middle" font-weight="700">DB</text>
+<line x1="640" y1="318" x2="960" y2="318" stroke="#f87171" stroke-width="3" stroke-opacity="0.8"/>
+<line x1="640" y1="338" x2="960" y2="338" stroke="#f87171" stroke-width="3" stroke-opacity="0.8"/>
+<line x1="640" y1="358" x2="960" y2="358" stroke="#f87171" stroke-width="3" stroke-opacity="0.8"/>
+<line x1="640" y1="378" x2="960" y2="378" stroke="#f87171" stroke-width="3" stroke-opacity="0.8"/>
+<line x1="640" y1="398" x2="960" y2="398" stroke="#f87171" stroke-width="3" stroke-opacity="0.8"/>
+<line x1="640" y1="418" x2="960" y2="418" stroke="#f87171" stroke-width="3" stroke-opacity="0.8"/>
+<line x1="640" y1="438" x2="960" y2="438" stroke="#f87171" stroke-width="3" stroke-opacity="0.8"/>
+<line x1="640" y1="472" x2="960" y2="472" stroke="#34d399" stroke-width="10"/>
+<g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="22">
+<rect x="1250" y="230" width="280" height="56" rx="28" fill="#171a23" stroke="#34d399" stroke-width="2"/><text x="1390" y="266" fill="#e8eaf0" text-anchor="middle">IN (...)</text>
+<rect x="1250" y="326" width="280" height="56" rx="28" fill="#171a23" stroke="#60a5fa" stroke-width="2"/><text x="1390" y="362" fill="#e8eaf0" text-anchor="middle">JOIN</text>
+<rect x="1250" y="422" width="280" height="56" rx="28" fill="#171a23" stroke="#facc15" stroke-width="2"/><text x="1390" y="458" fill="#e8eaf0" text-anchor="middle">DataLoader</text>
+<rect x="1250" y="518" width="280" height="56" rx="28" fill="#171a23" stroke="#a78bfa" stroke-width="2"/><text x="1390" y="554" fill="#e8eaf0" text-anchor="middle">include</text>
+</g>
+</svg>

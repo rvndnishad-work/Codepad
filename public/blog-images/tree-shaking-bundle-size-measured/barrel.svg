@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="470" viewBox="0 0 960 470" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="960" height="470" fill="#0f1117"/>
+<rect x="40" y="40" width="260" height="390" rx="14" fill="#171a23" stroke="#3a4152" stroke-width="2"/>
+<text x="170" y="86" fill="#e8eaf0" font-size="20" font-weight="700" text-anchor="middle">Plain</text>
+<rect x="70" y="120" width="200" height="52" rx="10" fill="#0f1117" stroke="#34d399" stroke-width="2"/><text x="170" y="153" fill="#34d399" font-size="18" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">slugify</text>
+<rect x="70" y="200" width="200" height="52" rx="10" fill="#0f1117" stroke="#facc15" stroke-width="2"/><text x="170" y="233" fill="#facc15" font-size="18" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">analytics</text>
+<rect x="70" y="280" width="200" height="52" rx="10" fill="#0f1117" stroke="#f87171" stroke-width="2"/><text x="170" y="313" fill="#f87171" font-size="18" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">buildTable()</text>
+<text x="170" y="400" fill="#9aa3b5" font-size="22" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">395 B</text>
+<rect x="350" y="40" width="260" height="390" rx="14" fill="#171a23" stroke="#3a4152" stroke-width="2"/>
+<text x="480" y="86" fill="#e8eaf0" font-size="20" font-weight="700" text-anchor="middle">@__PURE__</text>
+<rect x="380" y="120" width="200" height="52" rx="10" fill="#0f1117" stroke="#34d399" stroke-width="2"/><text x="480" y="153" fill="#34d399" font-size="18" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">slugify</text>
+<rect x="380" y="200" width="200" height="52" rx="10" fill="#0f1117" stroke="#facc15" stroke-width="2"/><text x="480" y="233" fill="#facc15" font-size="18" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">analytics</text>
+<text x="480" y="400" fill="#9aa3b5" font-size="22" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">271 B</text>
+<rect x="660" y="40" width="260" height="390" rx="14" fill="#171a23" stroke="#3a4152" stroke-width="2"/>
+<text x="790" y="86" fill="#e8eaf0" font-size="20" font-weight="700" text-anchor="middle">sideEffects: false</text>
+<rect x="690" y="120" width="200" height="52" rx="10" fill="#0f1117" stroke="#34d399" stroke-width="2"/><text x="790" y="153" fill="#34d399" font-size="18" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">slugify</text>
+<text x="790" y="400" fill="#9aa3b5" font-size="22" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">133 B</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9aa3b5"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#f87171"/></marker></defs>
+<rect width="960" height="360" fill="#0f1117"/>
+<rect x="40" y="110" width="220" height="110" rx="14" fill="#171a23" stroke="#60a5fa" stroke-width="3"/><text x="150" y="172" fill="#e8eaf0" font-size="20" text-anchor="middle" font-weight="700">Browser</text>
+<rect x="370" y="110" width="220" height="110" rx="14" fill="#171a23" stroke="#34d399" stroke-width="3"/><text x="480" y="172" fill="#e8eaf0" font-size="20" text-anchor="middle" font-weight="700">Your server</text>
+<rect x="700" y="110" width="220" height="110" rx="14" fill="#171a23" stroke="#a78bfa" stroke-width="3"/><text x="810" y="172" fill="#e8eaf0" font-size="20" text-anchor="middle" font-weight="700">Model API</text>
+<line x1="270" y1="150" x2="360" y2="150" stroke="#9aa3b5" stroke-width="3" marker-end="url(#a)"/><line x1="600" y1="150" x2="690" y2="150" stroke="#f87171" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#r)"/><text x="315" y="90" fill="#9aa3b5" font-size="16" text-anchor="middle" font-weight="700" font-family="ui-monospace, Menlo, Consolas, monospace">abort()</text>
+<text x="645" y="90" fill="#f87171" font-size="16" text-anchor="middle" font-weight="700" font-family="ui-monospace, Menlo, Consolas, monospace">abort()</text>
+<text x="645" y="270" fill="#f87171" font-size="16" text-anchor="middle" font-weight="700">often missing</text>
+<text x="150" y="270" fill="#9aa3b5" font-size="15" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">AbortController</text>
+<text x="480" y="270" fill="#9aa3b5" font-size="15" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">res.on close</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="800" viewBox="0 0 1600 800" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9aa3b5"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#f87171"/></marker></defs>
+<rect width="1600" height="800" fill="#0b0d12"/>
+<defs><radialGradient id="g" cx="50%" cy="50%" r="45%"><stop offset="0" stop-color="#60a5fa" stop-opacity="0.16"/><stop offset="1" stop-color="#60a5fa" stop-opacity="0"/></radialGradient></defs><rect width="1600" height="800" fill="url(#g)"/>
+<text x="72" y="300" fill="#a78bfa" font-size="24" font-weight="700" letter-spacing="5">AI ENGINEERING</text>
+<text x="72" y="372" fill="#f4f5f8" font-size="56" text-anchor="start" font-weight="800">Streaming LLM</text>
+<text x="72" y="436" fill="#f4f5f8" font-size="56" text-anchor="start" font-weight="800">responses,</text>
+<text x="72" y="500" fill="#f4f5f8" font-size="56" text-anchor="start" font-weight="800">tested</text>
+<rect x="570" y="370" width="60" height="60" rx="10" fill="#171a23" stroke="#60a5fa" stroke-width="3"/>
+<rect x="644" y="370" width="100" height="60" rx="10" fill="#171a23" stroke="#34d399" stroke-width="3"/>
+<rect x="758" y="370" width="50" height="60" rx="10" fill="#171a23" stroke="#facc15" stroke-width="3"/>
+<rect x="822" y="370" width="120" height="60" rx="10" fill="#171a23" stroke="#a78bfa" stroke-width="3"/>
+<rect x="956" y="370" width="80" height="60" rx="10" fill="#171a23" stroke="#60a5fa" stroke-width="3"/>
+<rect x="1050" y="370" width="70" height="60" rx="10" fill="#171a23" stroke="#34d399" stroke-width="3"/>
+<line x1="700" y1="320" x2="700" y2="480" stroke="#f87171" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="890" y1="320" x2="890" y2="480" stroke="#f87171" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="1050" y1="320" x2="1050" y2="480" stroke="#f87171" stroke-width="3" stroke-dasharray="8 8"/>
+<g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="22">
+<rect x="1250" y="230" width="280" height="56" rx="28" fill="#171a23" stroke="#60a5fa" stroke-width="2"/><text x="1390" y="266" fill="#e8eaf0" text-anchor="middle">data:</text>
+<rect x="1250" y="326" width="280" height="56" rx="28" fill="#171a23" stroke="#34d399" stroke-width="2"/><text x="1390" y="362" fill="#e8eaf0" text-anchor="middle">stream: true</text>
+<rect x="1250" y="422" width="280" height="56" rx="28" fill="#171a23" stroke="#facc15" stroke-width="2"/><text x="1390" y="458" fill="#e8eaf0" text-anchor="middle">\r\n</text>
+<rect x="1250" y="518" width="280" height="56" rx="28" fill="#171a23" stroke="#f87171" stroke-width="2"/><text x="1390" y="554" fill="#e8eaf0" text-anchor="middle">abort()</text>
+</g>
+</svg>

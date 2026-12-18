@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="800" viewBox="0 0 1600 800" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9aa3b5"/></marker></defs>
+<rect width="1600" height="800" fill="#0b0d12"/>
+<defs><radialGradient id="g" cx="50%" cy="50%" r="45%"><stop offset="0" stop-color="#34d399" stop-opacity="0.14"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient></defs><rect width="1600" height="800" fill="url(#g)"/>
+<text x="72" y="300" fill="#60a5fa" font-size="24" font-weight="700" letter-spacing="5">BACKEND</text>
+<text x="72" y="372" fill="#f4f5f8" font-size="56" text-anchor="start" font-weight="800">Job queues</text>
+<text x="72" y="436" fill="#f4f5f8" font-size="56" text-anchor="start" font-weight="800">in Postgres,</text>
+<text x="72" y="500" fill="#f4f5f8" font-size="56" text-anchor="start" font-weight="800">measured</text>
+<rect x="620" y="220" width="360" height="44" rx="8" fill="#171a23" stroke="#34d399" stroke-width="3"/>
+<circle cx="650" cy="242" r="9" fill="#34d399"/>
+<rect x="620" y="284" width="360" height="44" rx="8" fill="#171a23" stroke="#34d399" stroke-width="3"/>
+<circle cx="650" cy="306" r="9" fill="#34d399"/>
+<rect x="620" y="348" width="360" height="44" rx="8" fill="#171a23" stroke="#facc15" stroke-width="3"/>
+<rect x="620" y="412" width="360" height="44" rx="8" fill="#171a23" stroke="#3a4152" stroke-width="2"/>
+<rect x="620" y="476" width="360" height="44" rx="8" fill="#171a23" stroke="#3a4152" stroke-width="2"/>
+<rect x="620" y="540" width="360" height="44" rx="8" fill="#171a23" stroke="#3a4152" stroke-width="2"/>
+<circle cx="540" cy="242" r="18" fill="#171a23" stroke="#a78bfa" stroke-width="3"/><line x1="562" y1="242" x2="610" y2="242" stroke="#9aa3b5" stroke-width="3" marker-end="url(#a)"/>
+<circle cx="540" cy="306" r="18" fill="#171a23" stroke="#a78bfa" stroke-width="3"/><line x1="562" y1="306" x2="610" y2="306" stroke="#9aa3b5" stroke-width="3" marker-end="url(#a)"/>
+<g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="22">
+<rect x="1250" y="230" width="280" height="56" rx="28" fill="#171a23" stroke="#34d399" stroke-width="2"/><text x="1390" y="266" fill="#e8eaf0" text-anchor="middle">SKIP LOCKED</text>
+<rect x="1250" y="326" width="280" height="56" rx="28" fill="#171a23" stroke="#facc15" stroke-width="2"/><text x="1390" y="362" fill="#e8eaf0" text-anchor="middle">FOR UPDATE</text>
+<rect x="1250" y="422" width="280" height="56" rx="28" fill="#171a23" stroke="#60a5fa" stroke-width="2"/><text x="1390" y="458" fill="#e8eaf0" text-anchor="middle">lease</text>
+<rect x="1250" y="518" width="280" height="56" rx="28" fill="#171a23" stroke="#a78bfa" stroke-width="2"/><text x="1390" y="554" fill="#e8eaf0" text-anchor="middle">partial index</text>
+</g>
+</svg>

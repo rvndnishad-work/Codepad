@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9aa3b5"/></marker></defs>
+<rect width="960" height="480" fill="#0f1117"/>
+<text x="40" y="72" fill="#e8eaf0" font-size="18" text-anchor="start" font-weight="400">naive (duplicates)</text>
+<rect x="260" y="46" width="184" height="38" rx="6" fill="#f87171"/><text x="460.16666666666663" y="72" fill="#f87171" font-size="18" text-anchor="start" font-weight="700" font-family="ui-monospace, Menlo, Consolas, monospace">1.7 s</text>
+<text x="40" y="152" fill="#e8eaf0" font-size="18" text-anchor="start" font-weight="400">check-and-set</text>
+<rect x="260" y="126" width="69" height="38" rx="6" fill="#facc15"/><text x="344.575" y="152" fill="#facc15" font-size="18" text-anchor="start" font-weight="700" font-family="ui-monospace, Menlo, Consolas, monospace">0.6 s</text>
+<text x="40" y="232" fill="#e8eaf0" font-size="18" text-anchor="start" font-weight="400">FOR UPDATE</text>
+<rect x="260" y="206" width="520" height="38" rx="6" fill="#f87171"/><text x="796.0" y="232" fill="#f87171" font-size="18" text-anchor="start" font-weight="700" font-family="ui-monospace, Menlo, Consolas, monospace">4.8 s</text>
+<text x="40" y="312" fill="#e8eaf0" font-size="18" text-anchor="start" font-weight="400">SKIP LOCKED</text>
+<rect x="260" y="286" width="65" height="38" rx="6" fill="#34d399"/><text x="341.2166666666667" y="312" fill="#34d399" font-size="18" text-anchor="start" font-weight="700" font-family="ui-monospace, Menlo, Consolas, monospace">0.6 s</text>
+<text x="40" y="392" fill="#e8eaf0" font-size="18" text-anchor="start" font-weight="400">UPDATE claim</text>
+<rect x="260" y="366" width="69" height="38" rx="6" fill="#34d399"/><text x="344.575" y="392" fill="#34d399" font-size="18" text-anchor="start" font-weight="700" font-family="ui-monospace, Menlo, Consolas, monospace">0.6 s</text>
+<line x1="314" y1="30" x2="314" y2="430" stroke="#9aa3b5" stroke-width="2" stroke-dasharray="6 6"/><text x="314.1666666666667" y="460" fill="#9aa3b5" font-size="15" text-anchor="middle" font-weight="700">ideal 0.5 s</text>
+</svg>

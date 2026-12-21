@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="800" viewBox="0 0 1600 800" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1600" height="800" fill="#0b0d12"/>
+<defs><radialGradient id="g" cx="50%" cy="50%" r="45%"><stop offset="0" stop-color="#facc15" stop-opacity="0.14"/><stop offset="1" stop-color="#facc15" stop-opacity="0"/></radialGradient></defs><rect width="1600" height="800" fill="url(#g)"/>
+<text x="72" y="300" fill="#facc15" font-size="24" font-weight="700" letter-spacing="5">FRONTEND</text>
+<text x="72" y="372" fill="#f4f5f8" font-size="56" text-anchor="start" font-weight="800">Responsive</text>
+<text x="72" y="436" fill="#f4f5f8" font-size="56" text-anchor="start" font-weight="800">images,</text>
+<text x="72" y="500" fill="#f4f5f8" font-size="56" text-anchor="start" font-weight="800">tested</text>
+<rect x="620.0" y="240.0" width="480" height="320" rx="14" fill="none" stroke="#3a4152" stroke-width="3"/>
+<rect x="680.0" y="280.0" width="360" height="240" rx="14" fill="none" stroke="#60a5fa" stroke-width="3"/>
+<rect x="740.0" y="320.0" width="240" height="160" rx="14" fill="none" stroke="#a78bfa" stroke-width="3"/>
+<rect x="800.0" y="360.0" width="120" height="80" rx="14" fill="none" stroke="#34d399" stroke-width="3"/>
+<polyline points="800,430 840,380 870,410 900,370 920,430" fill="none" stroke="#34d399" stroke-width="3"/><circle cx="830" cy="380" r="8" fill="#facc15"/>
+<g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="22">
+<rect x="1250" y="230" width="280" height="56" rx="28" fill="#171a23" stroke="#60a5fa" stroke-width="2"/><text x="1390" y="266" fill="#e8eaf0" text-anchor="middle">srcset</text>
+<rect x="1250" y="326" width="280" height="56" rx="28" fill="#171a23" stroke="#facc15" stroke-width="2"/><text x="1390" y="362" fill="#e8eaf0" text-anchor="middle">sizes</text>
+<rect x="1250" y="422" width="280" height="56" rx="28" fill="#171a23" stroke="#34d399" stroke-width="2"/><text x="1390" y="458" fill="#e8eaf0" text-anchor="middle">loading=lazy</text>
+<rect x="1250" y="518" width="280" height="56" rx="28" fill="#171a23" stroke="#a78bfa" stroke-width="2"/><text x="1390" y="554" fill="#e8eaf0" text-anchor="middle">fetchpriority</text>
+</g>
+</svg>

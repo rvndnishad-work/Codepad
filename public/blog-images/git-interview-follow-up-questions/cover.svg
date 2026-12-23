@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="800" viewBox="0 0 1600 800" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1600" height="800" fill="#0b0d12"/>
+<defs><radialGradient id="g" cx="50%" cy="50%" r="45%"><stop offset="0" stop-color="#f87171" stop-opacity="0.12"/><stop offset="1" stop-color="#f87171" stop-opacity="0"/></radialGradient></defs><rect width="1600" height="800" fill="url(#g)"/>
+<text x="72" y="300" fill="#facc15" font-size="24" font-weight="700" letter-spacing="5">INTERVIEW</text>
+<text x="72" y="372" fill="#f4f5f8" font-size="56" text-anchor="start" font-weight="800">Git follow-up</text>
+<text x="72" y="436" fill="#f4f5f8" font-size="56" text-anchor="start" font-weight="800">questions,</text>
+<text x="72" y="500" fill="#f4f5f8" font-size="56" text-anchor="start" font-weight="800">run for real</text>
+<line x1="600" y1="460" x2="720" y2="460" stroke="#9aa3b5" stroke-width="3"/><line x1="720" y1="460" x2="840" y2="460" stroke="#9aa3b5" stroke-width="3"/><line x1="840" y1="460" x2="960" y2="460" stroke="#9aa3b5" stroke-width="3"/><line x1="960" y1="460" x2="1080" y2="460" stroke="#9aa3b5" stroke-width="3"/><line x1="720" y1="460" x2="840" y2="340" stroke="#a78bfa" stroke-width="3"/><line x1="840" y1="340" x2="960" y2="340" stroke="#a78bfa" stroke-width="3"/><line x1="960" y1="340" x2="1080" y2="460" stroke="#a78bfa" stroke-width="3"/><circle cx="600" cy="460" r="22" fill="#171a23" stroke="#60a5fa" stroke-width="4"/><circle cx="720" cy="460" r="22" fill="#171a23" stroke="#60a5fa" stroke-width="4"/><circle cx="840" cy="460" r="22" fill="#171a23" stroke="#60a5fa" stroke-width="4"/><circle cx="960" cy="460" r="22" fill="#171a23" stroke="#60a5fa" stroke-width="4"/><circle cx="1080" cy="460" r="22" fill="#171a23" stroke="#60a5fa" stroke-width="4"/><circle cx="840" cy="340" r="22" fill="#171a23" stroke="#a78bfa" stroke-width="4"/><circle cx="960" cy="340" r="22" fill="#171a23" stroke="#a78bfa" stroke-width="4"/><g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="22">
+<rect x="1250" y="230" width="300" height="56" rx="28" fill="#171a23" stroke="#a78bfa" stroke-width="2"/><text x="1400" y="266" fill="#e8eaf0" text-anchor="middle">rebase</text>
+<rect x="1250" y="326" width="300" height="56" rx="28" fill="#171a23" stroke="#34d399" stroke-width="2"/><text x="1400" y="362" fill="#e8eaf0" text-anchor="middle">reflog</text>
+<rect x="1250" y="422" width="300" height="56" rx="28" fill="#171a23" stroke="#f87171" stroke-width="2"/><text x="1400" y="458" fill="#e8eaf0" text-anchor="middle">--force-with-lease</text>
+<rect x="1250" y="518" width="300" height="56" rx="28" fill="#171a23" stroke="#60a5fa" stroke-width="2"/><text x="1400" y="554" fill="#e8eaf0" text-anchor="middle">bisect</text>
+</g>
+</svg>

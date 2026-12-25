@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="800" viewBox="0 0 1600 800" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1600" height="800" fill="#0b0d12"/>
+<defs><radialGradient id="g" cx="50%" cy="50%" r="45%"><stop offset="0" stop-color="#a78bfa" stop-opacity="0.16"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient></defs><rect width="1600" height="800" fill="url(#g)"/>
+<text x="72" y="300" fill="#a78bfa" font-size="24" font-weight="700" letter-spacing="5">AI ENGINEERING</text>
+<text x="72" y="372" fill="#f4f5f8" font-size="56" text-anchor="start" font-weight="800">RAG chunking,</text>
+<text x="72" y="436" fill="#f4f5f8" font-size="56" text-anchor="start" font-weight="800">measured</text>
+<rect x="620" y="200" width="300" height="400" rx="16" fill="#171a23" stroke="#3a4152" stroke-width="3"/>
+<rect x="640" y="220" width="260" height="70" rx="8" fill="none" stroke="#60a5fa" stroke-width="3"/>
+<line x1="660" y1="238" x2="860" y2="238" stroke="#3a4152" stroke-width="6" stroke-linecap="round"/>
+<line x1="660" y1="260" x2="823" y2="260" stroke="#3a4152" stroke-width="6" stroke-linecap="round"/>
+<line x1="660" y1="282" x2="846" y2="282" stroke="#3a4152" stroke-width="6" stroke-linecap="round"/>
+<rect x="640" y="300" width="260" height="110" rx="8" fill="none" stroke="#34d399" stroke-width="3"/>
+<line x1="660" y1="318" x2="860" y2="318" stroke="#3a4152" stroke-width="6" stroke-linecap="round"/>
+<line x1="660" y1="340" x2="823" y2="340" stroke="#3a4152" stroke-width="6" stroke-linecap="round"/>
+<line x1="660" y1="362" x2="846" y2="362" stroke="#3a4152" stroke-width="6" stroke-linecap="round"/>
+<line x1="660" y1="384" x2="809" y2="384" stroke="#3a4152" stroke-width="6" stroke-linecap="round"/>
+<line x1="660" y1="406" x2="832" y2="406" stroke="#3a4152" stroke-width="6" stroke-linecap="round"/>
+<rect x="640" y="420" width="260" height="60" rx="8" fill="none" stroke="#facc15" stroke-width="3"/>
+<line x1="660" y1="438" x2="860" y2="438" stroke="#3a4152" stroke-width="6" stroke-linecap="round"/>
+<line x1="660" y1="460" x2="823" y2="460" stroke="#3a4152" stroke-width="6" stroke-linecap="round"/>
+<rect x="640" y="490" width="260" height="90" rx="8" fill="none" stroke="#60a5fa" stroke-width="3"/>
+<line x1="660" y1="508" x2="860" y2="508" stroke="#3a4152" stroke-width="6" stroke-linecap="round"/>
+<line x1="660" y1="530" x2="823" y2="530" stroke="#3a4152" stroke-width="6" stroke-linecap="round"/>
+<line x1="660" y1="552" x2="846" y2="552" stroke="#3a4152" stroke-width="6" stroke-linecap="round"/>
+<line x1="660" y1="574" x2="809" y2="574" stroke="#3a4152" stroke-width="6" stroke-linecap="round"/>
+<line x1="940" y1="400" x2="1040" y2="400" stroke="#9aa3b5" stroke-width="3"/><polygon points="1040,390 1060,400 1040,410" fill="#9aa3b5"/>
+<rect x="1080" y="320" width="110" height="40" rx="8" fill="#171a23" stroke="#34d399" stroke-width="3"/>
+<rect x="1080" y="380" width="110" height="40" rx="8" fill="#171a23" stroke="#60a5fa" stroke-width="3"/>
+<rect x="1080" y="440" width="110" height="40" rx="8" fill="#171a23" stroke="#facc15" stroke-width="3"/>
+<g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="22">
+<rect x="1250" y="230" width="280" height="56" rx="28" fill="#171a23" stroke="#60a5fa" stroke-width="2"/><text x="1390" y="266" fill="#e8eaf0" text-anchor="middle">chunk size</text>
+<rect x="1250" y="326" width="280" height="56" rx="28" fill="#171a23" stroke="#facc15" stroke-width="2"/><text x="1390" y="362" fill="#e8eaf0" text-anchor="middle">overlap</text>
+<rect x="1250" y="422" width="280" height="56" rx="28" fill="#171a23" stroke="#34d399" stroke-width="2"/><text x="1390" y="458" fill="#e8eaf0" text-anchor="middle">## sections</text>
+<rect x="1250" y="518" width="280" height="56" rx="28" fill="#171a23" stroke="#a78bfa" stroke-width="2"/><text x="1390" y="554" fill="#e8eaf0" text-anchor="middle">token budget</text>
+</g>
+</svg>

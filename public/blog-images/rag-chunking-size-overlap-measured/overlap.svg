@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="960" height="420" fill="#0f1117"/>
+<rect x="40" y="60" width="106" height="44" rx="6" fill="#171a23" fill-opacity="1" stroke="#3a4152" stroke-width="2"/><text x="93.0" y="88" fill="#e8eaf0" font-size="15" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">Section:</text>
+<rect x="156" y="60" width="128" height="44" rx="6" fill="#171a23" fill-opacity="1" stroke="#3a4152" stroke-width="2"/><text x="220.0" y="88" fill="#e8eaf0" font-size="15" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">PostgreSQL</text>
+<rect x="294" y="60" width="106" height="44" rx="6" fill="#34d399" fill-opacity="0.2" stroke="#34d399" stroke-width="2"/><text x="347.0" y="88" fill="#e8eaf0" font-size="15" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">defaults</text>
+<rect x="410" y="60" width="40" height="44" rx="6" fill="#34d399" fill-opacity="0.2" stroke="#34d399" stroke-width="2"/><text x="430.0" y="88" fill="#e8eaf0" font-size="15" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">to</text>
+<rect x="460" y="60" width="62" height="44" rx="6" fill="#34d399" fill-opacity="0.2" stroke="#34d399" stroke-width="2"/><text x="491.0" y="88" fill="#e8eaf0" font-size="15" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">Read</text>
+<rect x="532" y="60" width="128" height="44" rx="6" fill="#34d399" fill-opacity="0.2" stroke="#34d399" stroke-width="2"/><text x="596.0" y="88" fill="#e8eaf0" font-size="15" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">Committed.</text>
+<rect x="670" y="60" width="62" height="44" rx="6" fill="#171a23" fill-opacity="1" stroke="#3a4152" stroke-width="2"/><text x="701.0" y="88" fill="#e8eaf0" font-size="15" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">Each</text>
+<rect x="742" y="60" width="117" height="44" rx="6" fill="#171a23" fill-opacity="1" stroke="#3a4152" stroke-width="2"/><text x="800.5" y="88" fill="#e8eaf0" font-size="15" text-anchor="middle" font-weight="400" font-family="ui-monospace, Menlo, Consolas, monospace">statement</text>
+<rect x="40" y="180" width="410" height="36" rx="8" fill="none" stroke="#f87171" stroke-width="3"/><text x="245.0" y="204" fill="#f87171" font-size="15" text-anchor="middle" font-weight="700">chunk 1</text>
+<rect x="460" y="180" width="399" height="36" rx="8" fill="none" stroke="#f87171" stroke-width="3"/><text x="659.5" y="204" fill="#f87171" font-size="15" text-anchor="middle" font-weight="700">chunk 2</text>
+<text x="40" y="160" fill="#f87171" font-size="16" text-anchor="start" font-weight="700">size 4, no overlap: answer cut</text>
+<rect x="40" y="290" width="410" height="36" rx="8" fill="none" stroke="#60a5fa" stroke-width="3"/><text x="245.0" y="314" fill="#60a5fa" font-size="15" text-anchor="middle" font-weight="700">chunk 1</text>
+<rect x="294" y="340" width="366" height="36" rx="8" fill="none" stroke="#34d399" stroke-width="3"/><text x="477.0" y="364" fill="#34d399" font-size="15" text-anchor="middle" font-weight="700">chunk 2 holds the answer</text>
+<text x="40" y="270" fill="#34d399" font-size="16" text-anchor="start" font-weight="700">size 4, overlap 2</text>
+</svg>
